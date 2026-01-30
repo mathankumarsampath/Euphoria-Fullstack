@@ -31,7 +31,7 @@ const LoginPage = () => {
 
       const { access, refresh } = response.data.tokens;
 
-      localStorage.setItem("authToken", access);  
+      localStorage.setItem("authToken", access);
       localStorage.setItem("refreshToken", refresh);
       localStorage.setItem("username", username);
 
@@ -39,7 +39,7 @@ const LoginPage = () => {
       navigate('/');
     } catch (error) {
       console.error("Login error:", error.response.data);
-      setErrorMessage(error.response.data.message || "Invalid credentials.");
+      setErrorMessage(error.response?.data?.message || "Invalid credentials.");
     }
   };
 

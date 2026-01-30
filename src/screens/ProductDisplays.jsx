@@ -73,7 +73,7 @@ const ProductPage = () => {
         }
       );
       console.log(response);
-      
+
 
       if (response.ok) {
         const result = await response.json();
@@ -178,7 +178,7 @@ const ProductPage = () => {
           </ImageSection>
 
           <InfoSection>
-            <Breadcrumb>{selectedProduct.category.join(" > ")}</Breadcrumb>
+            <Breadcrumb>{selectedProduct.category?.join(" > ") || "Category"}</Breadcrumb>
             <Title>{selectedProduct.name}</Title>
             <h5>{selectedProduct.stock > 0 ? `Items aviliable` : `Out of Stock`}</h5>
             <SmallGroup>
@@ -204,28 +204,36 @@ const ProductPage = () => {
                   />
                 </SizeLink>
               </TextSize>
-              {selectedProduct.size.map((size) => (
-                <SizeButton
-                  key={size}
-                  $isSelected={selectedSize === size}
-                  onClick={() => setSelectedSize(size)}
-                >
-                  {size}
-                </SizeButton>
-              ))}
+              {selectedProduct.size?.length > 0 ? (
+                selectedProduct.size.map((size) => (
+                  <SizeButton
+                    key={size}
+                    $isSelected={selectedSize === size}
+                    onClick={() => setSelectedSize(size)}
+                  >
+                    {size}
+                  </SizeButton>
+                ))
+              ) : (
+                <p>No sizes available</p>
+              )}
             </SizesContainer>
             <ColorsContainer>
               <h3>Colors Available:</h3>
               <ColorsDiv>
-                {selectedProduct.colour.map((color) => (
-                  <ColorDiv
-                    key={color}
-                    $isSelected={selectedColor === color}
-                    onClick={() => setSelectedColor(color)}
-                  >
-                    <ColorSpan color={color} />
-                  </ColorDiv>
-                ))}
+                {selectedProduct.colour?.length > 0 ? (
+                  selectedProduct.colour.map((color) => (
+                    <ColorDiv
+                      key={color}
+                      $isSelected={selectedColor === color}
+                      onClick={() => setSelectedColor(color)}
+                    >
+                      <ColorSpan color={color} />
+                    </ColorDiv>
+                  ))
+                ) : (
+                  <p>No colors available</p>
+                )}
               </ColorsDiv>
             </ColorsContainer>
             <SmallGroup>
@@ -742,7 +750,7 @@ const HeadButton = styled.button`
     height: 2px;
     border-radius: 50%;
     background-color: ${(props) =>
-      props.$isSelected ? "#000" : "transparent"};
+    props.$isSelected ? "#000" : "transparent"};
     transition: background-color 0.3s;
   }
   @media (max-width: 450px) {

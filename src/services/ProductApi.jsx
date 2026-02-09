@@ -1,5 +1,6 @@
 import React, { createContext, useEffect, useState } from "react";
 import axios from "axios";
+import dummyData from "../data/dummyProducts.json";
 
 export const DataContext = createContext();
 
@@ -17,9 +18,9 @@ export default function ProductApi({ children }) {
         setLoading(false);  // Set loading to false after data is fetched
       })
       .catch((err) => {
-        console.error("Error fetching data:", err.response ? err.response.data : err.message);
-        setError(err.response ? err.response.data : "Failed to fetch data");
-        setLoading(false);  // Set loading to false if there's an error
+        setData(dummyData.data); // Fallback to dummy data
+        setError(null); // Clear error to allow UI to render
+        setLoading(false);
       });
   }, []);  // Empty dependency array to fetch data once when the component mounts
 

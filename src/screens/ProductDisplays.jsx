@@ -7,6 +7,8 @@ import fullStar from "../assets/icons/star.svg";
 import halfStar from "../assets/icons/half-star.png";
 import unfilledStar from "../assets/icons/star-unfill.png";
 
+import dummyData from "../data/dummyProducts.json";
+
 const ProductPage = () => {
   const { id } = useParams();
   const [selectedProduct, setSelectedProduct] = useState(null);
@@ -21,7 +23,7 @@ const ProductPage = () => {
   useEffect(() => {
     if (selectedProduct) {
       setSelectedImage(selectedProduct.image);
-      setSelectedColor(selectedProduct.colour[0]);
+      setSelectedColor(selectedProduct.colour?.[0]);
       setSelectedSize(null);
       setActiveTab(1);
       window.scrollTo({ top: 0, behavior: "smooth" });
@@ -39,7 +41,13 @@ const ProductPage = () => {
         setSelectedProduct(result.data);
         setSelectedImage(result.data.image);
       } catch (err) {
-        setError(err.message);
+        // Fallback to specific dummy product or first available
+        const foundProduct = dummyData.data.find(p => p.id == id) || dummyData.data[0];
+        if (foundProduct) {
+          setSelectedProduct(foundProduct);
+          setSelectedImage(foundProduct.image);
+          setError(null);
+        }
       } finally {
         setLoading(false);
       }

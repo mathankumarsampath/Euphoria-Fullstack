@@ -1,0 +1,172 @@
+{
+    "data": [
+        {
+            "id": 1,
+            "name": "Classic White T-Shirt",
+            "description": "A timeless classic for your wardrobe. Made from 100% organic cotton, this t-shirt offers breathable comfort and a perfect fit for any casual occasion.",
+            "price": 29.99,
+            "discount_price": null,
+            "image": "/images/products/white-tshirt-main.jpg",
+            "category": [
+                "Men",
+                "T-Shirts",
+                "Casual"
+            ],
+            "size": [
+                "S",
+                "M",
+                "L",
+                "XL"
+            ],
+            "colour": [
+                "White",
+                "Black",
+                "Grey"
+            ],
+            "brand": "Urban Thread",
+            "rating": 4.5,
+            "totalReviews": 128,
+            "stock": 50,
+            "feature": {
+                "fabric": "Cotton",
+                "pattern": "Solid",
+                "fit": "Regular Fit",
+                "neck": "Round Neck",
+                "sleeves": "Short Sleeves",
+                "style": "Casual"
+            },
+            "galleries": [
+                {
+                    "id": 101,
+                    "image": "/images/products/white-tshirt-side.jpg"
+                },
+                {
+                    "id": 102,
+                    "image": "/images/products/white-tshirt-back.jpg"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "name": "Slim Fit Denim Jeans",
+            "description": "Premium denim jeans with a modern slim cut. Features durable stitching and a slight stretch for maximum mobility.",
+            "price": 59.99,
+            "discount_price": 49.99,
+            "image": "/images/products/denim-jeans-main.jpg",
+            "category": [
+                "Men",
+                "Jeans",
+                "Bottoms"
+            ],
+            "size": [
+                "30",
+                "32",
+                "34",
+                "36"
+            ],
+            "colour": [
+                "Blue",
+                "Dark Blue"
+            ],
+            "brand": "DenimCo",
+            "rating": 4.8,
+            "totalReviews": 85,
+            "stock": 25,
+            "feature": {
+                "fabric": "Denim",
+                "pattern": "Washed",
+                "fit": "Slim Fit",
+                "neck": "N/A",
+                "sleeves": "N/A",
+                "style": "Streetwear"
+            },
+            "galleries": [
+                {
+                    "id": 201,
+                    "image": "/images/products/denim-jeans-detail.jpg"
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "name": "Floral Summer Dress",
+            "description": "Lightweight and airy, this floral dress is perfect for summer days. Features a flattering silhouette and vibrant print.",
+            "price": 45.00,
+            "discount_price": null,
+            "image": "/images/products/floral-dress-main.jpg",
+            "category": [
+                "Women",
+                "Dresses",
+                "Summer"
+            ],
+            "size": [
+                "XS",
+                "S",
+                "M",
+                "L"
+            ],
+            "colour": [
+                "Red",
+                "Pink"
+            ],
+            "brand": "Bloom",
+            "rating": 4.2,
+            "totalReviews": 42,
+            "stock": 15,
+            "feature": {
+                "fabric": "Rayon",
+                "pattern": "Floral",
+                "fit": "A-Line",
+                "neck": "V-Neck",
+                "sleeves": "Sleeveless",
+                "style": "Bohemian"
+            },
+            "galleries": [
+                {
+                    "id": 301,
+                    "image": "/images/products/floral-dress-back.jpg"
+                },
+                {
+                    "id": 302,
+                    "image": "/images/products/floral-dress-pattern.jpg"
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "name": "Active Running Shoes",
+            "description": "High-performance running shoes designed for speed and comfort. Shock-absorbing sole and breathable mesh upper.",
+            "price": 89.99,
+            "discount_price": 79.99,
+            "image": "/images/products/running-shoes-main.jpg",
+            "category": [
+                "Men",
+                "Footwear",
+                "Sports"
+            ],
+            "size": [
+                "8",
+                "9",
+                "10",
+                "11"
+            ],
+            "colour": [
+                "Neon Green",
+                "Black"
+            ],
+            "brand": "RunFast",
+            "rating": 4.9,
+            "totalReviews": 210,
+            "stock": 8,
+            "feature": {
+                "fabric": "Mesh",
+                "pattern": "Colourblock",
+                "fit": "Regular",
+                "neck": "N/A",
+                "sleeves": "N/A",
+                "style": "Sporty"
+            },
+            "galleries": []
+        }
+    ]
+}

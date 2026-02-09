@@ -6,9 +6,9 @@
             "description": "A timeless classic for your wardrobe. Made from 100% organic cotton, this t-shirt offers breathable comfort and a perfect fit for any casual occasion.",
             "price": 29.99,
             "discount_price": null,
-            "image": "/images/products/white-tshirt-main.jpg",
+            "image": "/images/products/img-1.jpg",
             "category": [
-                "Men",
+                "mens collections",
                 "T-Shirts",
                 "Casual"
             ],
@@ -38,11 +38,11 @@
             "galleries": [
                 {
                     "id": 101,
-                    "image": "/images/products/white-tshirt-side.jpg"
+                    "image": "/images/products/img-2.jpg"
                 },
                 {
                     "id": 102,
-                    "image": "/images/products/white-tshirt-back.jpg"
+                    "image": "/images/products/img-3.jpg"
                 }
             ]
         },
@@ -52,9 +52,9 @@
             "description": "Premium denim jeans with a modern slim cut. Features durable stitching and a slight stretch for maximum mobility.",
             "price": 59.99,
             "discount_price": 49.99,
-            "image": "/images/products/denim-jeans-main.jpg",
+            "image": "/images/products/img-4.jpg",
             "category": [
-                "Men",
+                "mens collections",
                 "Jeans",
                 "Bottoms"
             ],
@@ -83,7 +83,7 @@
             "galleries": [
                 {
                     "id": 201,
-                    "image": "/images/products/denim-jeans-detail.jpg"
+                    "image": "/images/products/img-5.jpg"
                 }
             ]
         },
@@ -93,9 +93,9 @@
             "description": "Lightweight and airy, this floral dress is perfect for summer days. Features a flattering silhouette and vibrant print.",
             "price": 45.00,
             "discount_price": null,
-            "image": "/images/products/floral-dress-main.jpg",
+            "image": "/images/products/img-6.jpg",
             "category": [
-                "Women",
+                "womens collections",
                 "Dresses",
                 "Summer"
             ],
@@ -124,11 +124,11 @@
             "galleries": [
                 {
                     "id": 301,
-                    "image": "/images/products/floral-dress-back.jpg"
+                    "image": "/images/products/img-7.jpg"
                 },
                 {
                     "id": 302,
-                    "image": "/images/products/floral-dress-pattern.jpg"
+                    "image": "/images/products/img-8.jpg"
                 }
             ]
         },
@@ -138,9 +138,9 @@
             "description": "High-performance running shoes designed for speed and comfort. Shock-absorbing sole and breathable mesh upper.",
             "price": 89.99,
             "discount_price": 79.99,
-            "image": "/images/products/running-shoes-main.jpg",
+            "image": "/images/products/img-9.jpg",
             "category": [
-                "Men",
+                "mens collections",
                 "Footwear",
                 "Sports"
             ],
@@ -166,7 +166,12 @@
                 "sleeves": "N/A",
                 "style": "Sporty"
             },
-            "galleries": []
+            "galleries": [
+                {
+                    "id": 401,
+                    "image": "/images/products/img-10.jpg"
+                }
+            ]
         }
     ]
 }

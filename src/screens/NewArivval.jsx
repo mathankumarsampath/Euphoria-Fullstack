@@ -15,7 +15,7 @@ export default function NewArivval() {
     if (Array.isArray(data)) {
       const sortedProducts = data.sort(
         (a, b) => new Date(b.created_at) - new Date(a.created_at)
-      );
+      );  
       const latestProducts = sortedProducts.slice(0, 5);
       setNewarivval(latestProducts);
     }

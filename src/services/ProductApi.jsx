@@ -18,6 +18,8 @@ export default function ProductApi({ children }) {
         setLoading(false);  // Set loading to false after data is fetched
       })
       .catch((err) => {
+        console.log("ProductApi Catch Block Triggered:", err);
+        console.log("Using Dummy Data in Context:", dummyData.data);
         setData(dummyData.data); // Fallback to dummy data
         setError(null); // Clear error to allow UI to render
         setLoading(false);

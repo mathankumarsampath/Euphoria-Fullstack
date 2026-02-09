@@ -41,8 +41,13 @@ const ProductPage = () => {
         setSelectedProduct(result.data);
         setSelectedImage(result.data.image);
       } catch (err) {
+        console.log("Caught Error in fetch:", err);
+        console.log("Dummy Data Loaded:", dummyData);
+
         // Fallback to specific dummy product or first available
-        const foundProduct = dummyData.data.find(p => p.id == id) || dummyData.data[0];
+        const foundProduct = dummyData.data.find(p => p.id === Number(id)) || dummyData.data[0];
+        console.log("Found Fallback Product:", foundProduct);
+
         if (foundProduct) {
           setSelectedProduct(foundProduct);
           setSelectedImage(foundProduct.image);

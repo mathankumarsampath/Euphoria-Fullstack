@@ -56,7 +56,6 @@ export default function MensCollections() {
           );
           setMenCollections(filteredProduct);
 
-          // 🔥 Call the wishlist status on page load
           await fetchWishlistStatus();
         }
       } catch (error) {

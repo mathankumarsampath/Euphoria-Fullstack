@@ -1,15 +1,15 @@
 import React from "react";
-import Header from "../components/Header";
-import Footer from "../components/Footer";
-import SlideShow from "../screens/SlideShow";
-import BrandsScreen from "../screens/BrandsScreen";
-import OfferSec from "../screens/OfferSec";
-import Offerdiv from "../screens/Offerdiv";
-import NewArivval from "../screens/NewArivval";
-import MensCategory from "../screens/MensCategory";
-import WomensCategory from "../screens/WomensCategory";
-import Limelight from "../screens/Limelight";
-import Feedback from "../screens/Feedback";
+import Header from "../components/layout/Header";
+import Footer from "../components/layout/Footer";
+import SlideShow from "../components/sections/SlideShow";
+import BrandsScreen from "../components/sections/BrandsScreen";
+import OfferSec from "../components/sections/OfferSec";
+import Offerdiv from "../components/sections/Offerdiv";
+import NewArivval from "../components/sections/NewArivval";
+import MensCategory from "../components/sections/MensCategory";
+import WomensCategory from "../components/sections/WomensCategory";
+import Limelight from "../components/sections/Limelight";
+import Feedback from "../components/sections/Feedback";
 
 export default function Home() {
   return (

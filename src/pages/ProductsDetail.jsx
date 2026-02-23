@@ -1,14 +1,14 @@
 import React from "react";
 
-import Header from "../components/Header";
-import Footer from "../components/Footer";
-import ProductDisplays from "../screens/ProductDisplays";
+import Header from "../components/layout/Header";
+import Footer from "../components/layout/Footer";
+import ProductDisplays from "../components/sections/ProductDisplays";
 
 export default function ProductsDetail() {
   return (
     <>
       <Header />
-      <ProductDisplays/>
+      <ProductDisplays />
       <Footer />
     </>
   );
